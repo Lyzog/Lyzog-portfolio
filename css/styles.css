@@ -1,0 +1,161 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --primary-color: #e27924;
+    --secondary-color: #292929;
+    --highlight-color: #ee8e40;
+    --dark-color: #333;
+    --text-color: #ffffff;
+    --background-color: #2d1033;
+}
+
+body {
+    font-family: 'Google Sans Flex', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    background: var(--background-color);
+    color: var(--text-color);
+}
+
+body .logo {
+    max-width: 50px;
+    max-height: 50px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+ul {
+    list-style: none;
+    gap: 10px;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+
+/* navbar */
+.navbar {
+    background: var(--secondary-color);
+    padding: 20px;
+}
+
+.navbar .container {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .main-menu {
+    display: flex;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.navbar .main-menu ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: nowrap;
+}
+
+.navbar ul li a {
+    padding: 10px clamp(0px, 1vw, 20px);
+    display: inline-block;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.navbar ul li a:hover {
+    color: var(--primary-color);
+}
+
+
+
+/* Utility Classes */
+.container {
+    width: 100%;
+    margin: auto;
+    padding: 0 15px;
+}
+
+.container-sm {
+    max-width: 800px;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
+.container .p {
+    margin-bottom: 20px;
+}
+
+
+
+/* buttons */
+.btn {
+    display: inline-block;
+    padding: 13px 20px;
+    background: var(--highlight-color);
+    color: var(--text-color);
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.navbar .btn:hover {
+
+    background: var(--primary-color);
+    color: var(--dark-color);
+}
+
+.btn:hover {
+
+    background: var(--primary-color);
+    color: var(--dark-color);
+}
+
+.btn-primary {
+    background: var(--primary-color);
+    color: var(--dark-color);
+}
+
+.btn-dark {
+    background: var(--dark-color);
+    color: var(--text-color);
+}
+
+.btn-block {
+    display: block;
+    width: 100%;
+}
+
+
+
+/* footer */
+.footer .container {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    margin: 10px 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer .container ul li {
+    padding: 10px clamp(0px, 1vw, 5px);
+    display: inline-block;
+    font-weight: 600;
+    white-space: nowrap;
+}
